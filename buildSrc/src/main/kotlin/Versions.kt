@@ -6,7 +6,7 @@ object Versions {
 
     //  Latest Version:
     //  Visit https://central.sonatype.com and search for: g:org.springframework.boot a:spring-boot
-    const val springBoot = "4.1.2"
+    const val springBoot = "4.1.3"
 
     object Plugins {
 
